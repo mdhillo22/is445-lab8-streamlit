@@ -4,7 +4,7 @@ import altair as alt
 from vega_datasets import data
 
 st.title("Streamlit App for IS445: ID31215")
-st.text("The URL for this app is: YOUR_LAB8_STREAMLIT_URL")
+st.text("The URL for this app is: https://is445-lab8-app-6ldpprlny9ppvqhgmtywbt.streamlit.app/")
 
 source = data.seattle_weather()
 
